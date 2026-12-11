@@ -858,6 +858,7 @@ def generate_pdf_api():
         }), 500
 
 
+
 # =====================================================
 # VERIFY DIGITALLY SIGNED PDFS
 # =====================================================
@@ -870,9 +871,23 @@ def verify_papers_api():
 
         result = verify_all_papers()
 
-        return jsonify(result), (
-            200 if result.get("success") else 400
-        )
+        print("Verification result:", result)
+
+        if not isinstance(result, dict):
+            return jsonify({
+                "ok": False,
+                "success": False,
+                "error": "Verification function returned no result."
+            }), 500
+
+        return jsonify({
+            "ok": True,
+            "success": result.get("success", False),
+            "total": result.get("total", 0),
+            "authentic": result.get("authentic", 0),
+            "tampered": result.get("tampered", 0),
+            "missing": result.get("missing", 0)
+        }), 200
 
     except Exception as e:
 
@@ -880,10 +895,9 @@ def verify_papers_api():
 
         return jsonify({
             "ok": False,
+            "success": False,
             "error": str(e)
         }), 500
-
-
 # =====================================================
 # DOWNLOAD QUESTION PAPER
 # =====================================================
@@ -925,7 +939,7 @@ def download_question_paper():
 
         verification = verify_all_papers()
 
-        if not verification.get("success", False):
+        if not isinstance(verification, dict) or not verification.get("success", False):
 
             return jsonify({
                 "ok": False,
@@ -988,11 +1002,9 @@ def download_answer_key():
         }), 404
 
     try:
-
         verification = verify_all_papers()
 
-        if not verification.get("success", False):
-
+        if not isinstance(verification, dict) or not verification.get("success", False):
             return jsonify({
                 "ok": False,
                 "error": "PDF verification failed. Download blocked."

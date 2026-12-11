@@ -20,7 +20,7 @@ KEYS_DIR = BASE_DIR / "keys"
 PRIVATE_KEY_FILE = KEYS_DIR / "private_key.pem"
 PUBLIC_KEY_FILE = KEYS_DIR / "public_key.pem"
 
-EXPECTED_PAPERS = 500
+EXPECTED_PAPERS = 1000
 
 
 # =====================================
@@ -37,8 +37,7 @@ def setup_keys():
 
     if PRIVATE_KEY_FILE.exists() or PUBLIC_KEY_FILE.exists():
         raise RuntimeError(
-            "Only one RSA key exists. Restore the matching key pair "
-            "before continuing. Do not generate a replacement blindly."
+            "Only one RSA key exists. Restore the matching key pair."
         )
 
     print("Generating new RSA key pair...")
@@ -74,6 +73,9 @@ def setup_keys():
 
 def load_private_key():
 
+    if not PRIVATE_KEY_FILE.exists():
+        raise FileNotFoundError("Private key not found.")
+
     key_data = PRIVATE_KEY_FILE.read_bytes()
 
     try:
@@ -87,11 +89,14 @@ def load_private_key():
 
         return serialization.load_pem_private_key(
             key_data,
-            password=password.encode()
+            password=password.encode("utf-8")
         )
 
 
 def load_public_key():
+
+    if not PUBLIC_KEY_FILE.exists():
+        raise FileNotFoundError("Public key not found.")
 
     return serialization.load_pem_public_key(
         PUBLIC_KEY_FILE.read_bytes()
@@ -114,6 +119,9 @@ def sign_all_pdfs():
     SIGNATURE_DIR.mkdir(parents=True, exist_ok=True)
 
     papers = sorted(PDF_DIR.glob("*.pdf"))
+
+    if not papers:
+        raise RuntimeError("No PDF files found to sign.")
 
     signed = 0
 
@@ -151,9 +159,15 @@ def sign_all_pdfs():
 
 def verify_all_papers():
 
+    if not PDF_DIR.exists():
+        raise FileNotFoundError("PDF folder not found.")
+
     public_key = load_public_key()
 
     papers = sorted(PDF_DIR.glob("*.pdf"))
+
+    if not papers:
+        raise RuntimeError("No PDF files found to verify.")
 
     authentic = 0
     tampered = 0
@@ -194,6 +208,13 @@ def verify_all_papers():
 
     total = len(papers)
 
+    success = (
+        total == EXPECTED_PAPERS
+        and authentic == EXPECTED_PAPERS
+        and tampered == 0
+        and missing == 0
+    )
+
     print("\n====================================")
     print("         FINAL VERIFICATION")
     print("====================================")
@@ -203,19 +224,20 @@ def verify_all_papers():
     print("Tampered:", tampered)
     print("Missing signatures:", missing)
 
-    print("====================================")
-
-    if (
-        total == EXPECTED_PAPERS
-        and authentic == EXPECTED_PAPERS
-        and tampered == 0
-        and missing == 0
-    ):
-        print("SUCCESS: ALL 500 PDFs VERIFIED!")
+    if success:
+        print("SUCCESS: ALL 1000 PDFs VERIFIED!")
     else:
-        print("WARNING: NOT ALL 500 PDFs ARE VERIFIED!")
+        print("WARNING: NOT ALL 1000 PDFs VERIFIED!")
 
     print("====================================")
+
+    return {
+        "success": success,
+        "total": total,
+        "authentic": authentic,
+        "tampered": tampered,
+        "missing": missing
+    }
 
 
 # =====================================
@@ -227,9 +249,9 @@ if __name__ == "__main__":
     try:
         setup_keys()
 
-        sign_all_pdfs()
+        result = verify_all_papers()
 
-        verify_all_papers()
+        print("\nVerification Result:", result)
 
     except Exception as error:
         print("\nERROR:", error)

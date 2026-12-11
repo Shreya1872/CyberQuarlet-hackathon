@@ -2,22 +2,43 @@
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import padding
 
 BASE_DIR = Path(__file__).resolve().parent
+
+load_dotenv(BASE_DIR / ".env")
+
 PDF_DIR = BASE_DIR / "generated_papers" / "pdf"
 SIGNATURE_DIR = PDF_DIR / "signatures"
 KEYS_DIR = BASE_DIR / "keys"
 
+PRIVATE_KEY_FILE = KEYS_DIR / "private_key.pem"
+
 
 def sign_all_papers():
+
     SIGNATURE_DIR.mkdir(parents=True, exist_ok=True)
 
-   private_key = serialization.load_pem_private_key(
-    (KEYS_DIR / "private_key.pem").read_bytes(),
-    password=None
-)
+    # Get private key password
+    password = os.getenv("PRIVATE_KEY_PASSWORD")
+
+    if not password:
+        raise RuntimeError(
+            "PRIVATE_KEY_PASSWORD is missing from backend/.env"
+        )
+
+    # Check private key file
+    if not PRIVATE_KEY_FILE.exists():
+        raise FileNotFoundError("Private key file not found.")
+
+    # Load encrypted private key
+    private_key = serialization.load_pem_private_key(
+        PRIVATE_KEY_FILE.read_bytes(),
+        password=password.encode("utf-8")
+    )
+
     papers = sorted(PDF_DIR.glob("*.pdf"))
 
     if not papers:
@@ -25,7 +46,10 @@ def sign_all_papers():
 
     signed = 0
 
+    print("\n========== PDF SIGNING ==========")
+
     for paper in papers:
+
         signature = private_key.sign(
             paper.read_bytes(),
             padding.PSS(
@@ -53,4 +77,8 @@ def sign_all_papers():
 
 
 if __name__ == "__main__":
-    sign_all_papers()
+
+    try:
+        sign_all_papers()
+    except Exception as error:
+        print("Signing error:", error)

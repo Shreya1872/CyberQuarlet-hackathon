@@ -1,5 +1,5 @@
-
 import csv
+import time
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -18,11 +18,8 @@ from verify_keys import verify_all_papers
 
 BASE_DIR = Path(__file__).resolve().parent
 
-
 CSV_DIR = BASE_DIR / "generated_papers"
 OUTPUT_DIR = BASE_DIR / "generated_papers" / "pdf"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
@@ -84,7 +81,10 @@ def generate_single_centre_pdf(csv_file, centre_id, styles):
 
     for index, q in enumerate(questions, start=1):
 
-        question_text = escape(q.get("question", ""))
+        # Supports both "question" and "question_text" column names
+        question_text = escape(
+            q.get("question") or q.get("question_text") or ""
+        )
 
         elements.append(Paragraph(
             f"<b>Q{index}.</b> {question_text}",
@@ -92,7 +92,7 @@ def generate_single_centre_pdf(csv_file, centre_id, styles):
         ))
 
         for option in ["A", "B", "C", "D"]:
-            option_text = escape(q.get(option, ""))
+            option_text = escape(q.get(option, "") or "")
 
             elements.append(Paragraph(
                 f"{option}. {option_text}",
@@ -124,8 +124,8 @@ def generate_single_centre_pdf(csv_file, centre_id, styles):
 
     for index, q in enumerate(questions, start=1):
 
-        answer = escape(q.get("answer", ""))
-        question_id = escape(q.get("id", ""))
+        answer = escape(q.get("answer", "") or "")
+        question_id = escape(str(q.get("id", "") or ""))
 
         answer_elements.append(Paragraph(
             f"Question {index} - ID: {question_id} - "
@@ -148,33 +148,51 @@ def generate_pdfs():
     )
 
     if len(csv_files) != 500:
-        print(f"ERROR: Expected 500 CSV files, found {len(csv_files)}")
-        return False
+        raise RuntimeError(
+            f"Expected 500 CSV papers, found {len(csv_files)}. "
+            "Click 'Generate all papers' first."
+        )
 
     print(f"Found {len(csv_files)} CSV question papers.")
 
-    styles = getSampleStyleSheet()
+    # Remove old PDFs and signatures so counts always match
+    def safe_delete(path):
+        for _ in range(5):
+            try:
+                path.unlink()
+                return
+            except PermissionError:
+                time.sleep(0.5)
+        raise RuntimeError(
+            f"{path.name} is locked by another program. "
+            "Close any PDF viewer/browser tab showing it and pause OneDrive sync."
+        )
 
+    for old in OUTPUT_DIR.glob("*.pdf"):
+        safe_delete(old)
+
+    sig_dir = OUTPUT_DIR / "signatures"
+    if sig_dir.exists():
+        for old in sig_dir.glob("*"):
+            if old.is_file():
+                safe_delete(old)
+
+    styles = getSampleStyleSheet()
     total_pdfs = 0
 
     # 1. Generate PDFs for all centres
 
     print("\n===== PDF GENERATION =====")
 
-    try:
-        for csv_file in csv_files:
+    for csv_file in csv_files:
 
-            centre_id = csv_file.stem.split("_")[1]
+        centre_id = csv_file.stem.split("_")[1]
 
-            total_pdfs += generate_single_centre_pdf(
-                csv_file,
-                centre_id,
-                styles
-            )
-
-    except Exception as e:
-        print("PDF generation error:", e)
-        return False
+        total_pdfs += generate_single_centre_pdf(
+            csv_file,
+            centre_id,
+            styles
+        )
 
     print(f"\nTotal PDFs generated: {total_pdfs}")
 
@@ -182,38 +200,26 @@ def generate_pdfs():
 
     print("\n===== DIGITAL SIGNING =====")
 
-    try:
-        signed_count = sign_all_papers()
+    signed_count = sign_all_papers()
 
-        if signed_count != total_pdfs:
-            print(
-                f"ERROR: Expected {total_pdfs} signatures, "
-                f"but got {signed_count}."
-            )
-            return False
-
-    except Exception as e:
-        print("Signing error:", e)
-        return False
+    if signed_count != total_pdfs:
+        raise RuntimeError(
+            f"Expected {total_pdfs} signatures, but got {signed_count}."
+        )
 
     # 3. Verify all signatures
 
     print("\n===== SIGNATURE VERIFICATION =====")
 
-    try:
-        verification = verify_all_papers()
+    verification = verify_all_papers()
 
-        if not verification["success"]:
-            print("ERROR: Signature verification failed!")
-            return False
+    if not isinstance(verification, dict) or not verification.get("success"):
+        raise RuntimeError(f"Signature verification failed: {verification}")
 
-        if verification["total"] != total_pdfs:
-            print("ERROR: PDF verification count does not match.")
-            return False
-
-    except Exception as e:
-        print("Verification error:", e)
-        return False
+    if verification.get("total") != total_pdfs:
+        raise RuntimeError(
+            "Verified PDF count does not match generated PDFs."
+        )
 
     print("\n====================================")
     print(" CYBERQUARLET WORKFLOW COMPLETED")
@@ -221,9 +227,9 @@ def generate_pdfs():
     print("Centres processed: 500")
     print(f"PDFs generated: {total_pdfs}")
     print(f"PDFs signed: {signed_count}")
-    print(f"PDFs verified: {verification['authentic']}")
-    print(f"Tampered: {verification['tampered']}")
-    print(f"Missing: {verification['missing']}")
+    print(f"PDFs verified: {verification.get('authentic')}")
+    print(f"Tampered: {verification.get('tampered')}")
+    print(f"Missing: {verification.get('missing')}")
     print("====================================")
 
     return True
@@ -231,7 +237,8 @@ def generate_pdfs():
 
 if __name__ == "__main__":
 
-    success = generate_pdfs()
-
-    if not success:
+    try:
+        generate_pdfs()
+    except Exception as error:
+        print("ERROR:", error)
         raise SystemExit(1)

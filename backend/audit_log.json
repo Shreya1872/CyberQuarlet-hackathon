@@ -111,5 +111,170 @@
       "paper_id": "PAPER-DEMO-01",
       "centre_id": 101
     }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 07:26:18",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "SECURE_RELEASE",
+    "time": "2026-12-11 07:26:27",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 07:34:52",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 07:43:47",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 07:43:49",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 07:43:50",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 07:43:52",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 07:43:57",
+    "details": {
+      "paper_id": "PAPER-DEMO-07",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PDF_GENERATED_AND_SIGNED",
+    "time": "2026-12-11 08:16:54",
+    "details": {}
+  },
+  {
+    "event": "QUESTION_PAPER_DOWNLOADED",
+    "time": "2026-12-11 08:22:25",
+    "details": {
+      "centre_id": 101
+    }
+  },
+  {
+    "event": "ANSWER_KEY_DOWNLOADED",
+    "time": "2026-12-11 08:22:26",
+    "details": {
+      "centre_id": 101
+    }
+  },
+  {
+    "event": "QUESTION_PAPER_DOWNLOADED",
+    "time": "2026-12-11 08:24:35",
+    "details": {
+      "centre_id": 101
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 08:26:52",
+    "details": {
+      "paper_id": "PAPER-DEMO-01",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 08:26:57",
+    "details": {
+      "paper_id": "PAPER-DEMO-02",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "PAPER_GENERATED",
+    "time": "2026-12-11 08:27:03",
+    "details": {
+      "paper_id": "PAPER-DEMO-03",
+      "centre_id": 101,
+      "question_count": 90
+    }
+  },
+  {
+    "event": "TRUSTEE_APPROVAL",
+    "time": "2026-12-11 08:27:23",
+    "details": {
+      "trustee_id": "T3"
+    }
+  },
+  {
+    "event": "SECURE_RELEASE",
+    "time": "2026-12-11 08:27:59",
+    "details": {
+      "paper_id": "PAPER-DEMO-03",
+      "centre_id": 102
+    }
+  },
+  {
+    "event": "PDF_GENERATED_AND_SIGNED",
+    "time": "2026-12-11 08:29:37",
+    "details": {}
+  },
+  {
+    "event": "QUESTION_PAPER_DOWNLOADED",
+    "time": "2026-12-11 08:29:50",
+    "details": {
+      "centre_id": 101
+    }
+  },
+  {
+    "event": "QUESTION_PAPER_DOWNLOADED",
+    "time": "2026-12-11 08:30:06",
+    "details": {
+      "centre_id": 102
+    }
+  },
+  {
+    "event": "ANSWER_KEY_DOWNLOADED",
+    "time": "2026-12-11 08:30:15",
+    "details": {
+      "centre_id": 102
+    }
   }
 ]
