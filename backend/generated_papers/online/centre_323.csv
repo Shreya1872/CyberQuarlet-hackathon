@@ -1,0 +1,91 @@
+id,topic,setter,difficulty,question,A,B,C,D,answer
+Q1589,Networks,S07,easy,What is the transmission delay in ms of a 100000-bit packet on a 20 Mbps link?,8,2,7,5,D
+Q2460,Computer Architecture,S31,easy,What is the binary form of decimal 311?,100110111,100101000,101011011,101100110,A
+Q1744,Networks,S33,hard,"51 packets cross 7 store-and-forward links, each taking 8 ms per packet. Ignoring other delays, what is the total time in ms?",403,483,448,456,D
+Q1420,Operating Systems,S08,hard,"How many FIFO page faults occur for references [2, 6, 6, 1, 4, 5, 5, 1, 6, 1] with 4 initially empty frames?",5,4,3,8,A
+Q2085,Cybersecurity,S24,hard,"For RSA with p=29, q=13 and e=13, what is the private exponent d?",204,213,152,181,D
+Q2597,Computer Architecture,S14,medium,"Cache time is 16 ns, memory time 220 ns, hit ratio 90%. A miss costs both. What is the average access time in ns?",32,42,34,38,D
+Q0080,Programming,S11,easy,"In Python, what does print(5 * 2 + 41) output?",48,42,51,60,C
+Q1979,Cybersecurity,S35,medium,"Diffie-Hellman uses p=41, g=5, private keys 3 and 5. What is the shared secret?",32,27,31,29,A
+Q0639,Algorithms,S25,easy,What is the worst-case number of elements probed by binary search on 29055 sorted items?,16,15,13,12,B
+Q1353,Operating Systems,S22,medium,"Four processes arrive at time 0 with bursts [19, 8, 7, 3] ms. What is the average FCFS waiting time in ms?",20,23,17,24,A
+Q0169,Programming,S12,medium,"What is the value of sum(range(16, 31, 3)) in Python?",91,127,110,118,C
+Q1180,DBMS,S05,hard,How many blocks store 63688 unspanned records of 120 bytes with block size 1024 bytes?,7607,7961,9094,7661,B
+Q0099,Programming,S31,easy,"In Python, what does print(23 * 25 + 44) output?",725,619,694,633,B
+Q0392,Data Structures,S13,easy,"Values [66, 90, 26, 77, 31, 13] are pushed onto a stack in order, then 1 are popped. What is on top?",34,35,31,36,C
+Q1720,Networks,S34,hard,"30 packets cross 4 store-and-forward links, each taking 5 ms per packet. Ignoring other delays, what is the total time in ms?",165,193,173,169,A
+Q2749,Discrete Maths,S19,easy,What is the GCD of 416 and 78?,26,29,27,31,A
+Q1568,Networks,S14,easy,What is the transmission delay in ms of a 10000-bit packet on a 2 Mbps link?,8,6,5,7,C
+Q2624,Computer Architecture,S01,hard,A 7-stage pipeline with 4 ns per stage runs 42 instructions with no stalls. What is the total time in ns?,201,192,186,168,B
+Q2630,Computer Architecture,S34,hard,A 6-stage pipeline with 5 ns per stage runs 155 instructions with no stalls. What is the total time in ns?,722,761,924,800,D
+Q0203,Programming,S09,hard,"Given f(0)=13 and f(n)=f(n-1)+7*n, what is f(4)?",83,96,97,88,A
+Q1194,DBMS,S29,hard,How many blocks store 56478 unspanned records of 80 bytes with block size 512 bytes?,9392,8721,9413,9996,C
+Q0399,Data Structures,S10,easy,"Values [69, 14, 52, 20, 28, 17] are pushed onto a stack in order, then 3 are popped. What is on top?",47,54,52,55,C
+Q2807,Discrete Maths,S01,medium,In how many ways can a committee of 3 be chosen from 27 people?,3222,2925,2477,2482,B
+Q2996,Discrete Maths,S35,hard,What is 6^43 mod 33?,16,15,20,18,D
+Q1926,Cybersecurity,S30,medium,"Diffie-Hellman uses p=37, g=9, private keys 9 and 7. What is the shared secret?",0,3,2,1,D
+Q0613,Algorithms,S08,easy,What is the worst-case number of elements probed by binary search on 47372 sorted items?,17,18,13,16,D
+Q0894,Algorithms,S22,hard,"0/1 knapsack: weights [4, 13, 9, 6], profits [26, 35, 21, 76], capacity 25. What is the maximum profit?",140,137,155,136,B
+Q2499,Computer Architecture,S13,easy,What is the binary form of decimal 555?,1000101011,1001010001,1010001011,111000110,A
+Q1654,Networks,S29,medium,What is the network address of host 192.168.25.42/28?,192.168.25.32,192.168.25.96,192.168.25.160,192.168.25.48,A
+Q1285,Operating Systems,S24,easy,How many 16 KB pages are needed for a 345 KB process?,20,25,18,22,D
+Q0573,Data Structures,S20,hard,"Keys [72, 68, 88, 93, 146] are inserted into a table of size 17 using h(k)=k mod 17 and linear probing. Which slot holds 146?",11,10,8,9,B
+Q1164,DBMS,S23,hard,How many blocks store 32697 unspanned records of 120 bytes with block size 2048 bytes?,1915,1646,1826,1924,D
+Q1747,Networks,S02,hard,"32 packets cross 6 store-and-forward links, each taking 5 ms per packet. Ignoring other delays, what is the total time in ms?",183,185,196,204,B
+Q0964,DBMS,S32,easy,Table R has 9 rows and S has 23 rows. How many rows does R CROSS JOIN S return?,185,235,207,182,C
+Q1276,Operating Systems,S40,easy,How many 4 KB pages are needed for a 744 KB process?,159,157,186,164,C
+Q0042,Programming,S32,easy,"In Python, what does print(27 * 20 + 39) output?",513,579,636,639,B
+Q2904,Discrete Maths,S15,hard,What is 6^37 mod 78?,8,9,7,6,D
+Q1862,Cybersecurity,S18,easy,Encrypt SIGNAL with a Caesar cipher using shift 2.,UKIPCN,VLJQDO,PFDKXI,FVTANY,A
+Q2725,Discrete Maths,S23,easy,What is the GCD of 286 and 385?,11,14,13,9,A
+Q1192,DBMS,S11,hard,How many blocks store 27108 unspanned records of 100 bytes with block size 512 bytes?,6425,6215,5422,4446,C
+Q2866,Discrete Maths,S17,medium,In how many ways can a committee of 2 be chosen from 38 people?,665,703,710,648,B
+Q2222,Software Engineering,S26,medium,A connected control flow graph has 50 edges and 35 nodes. What is its cyclomatic complexity?,17,18,15,14,A
+Q2578,Computer Architecture,S36,medium,"Cache time is 7 ns, memory time 320 ns, hit ratio 95%. A miss costs both. What is the average access time in ns?",23,19,25,24,A
+Q0383,Data Structures,S06,easy,"Values [74, 54, 60, 97, 32, 68] are pushed onto a stack in order, then 1 are popped. What is on top?",31,28,35,32,D
+Q1688,Networks,S10,medium,What is the network address of host 192.168.190.199/25?,192.168.190.0,192.168.190.192,192.168.190.128,192.168.190.64,C
+Q1075,DBMS,S21,medium,"Queries return 213 and 166 distinct rows, with 28 in common. How many rows does their UNION return?",357,320,351,376,C
+Q2142,Software Engineering,S35,easy,A 56 KLOC module has 504 defects. What is the defect density per KLOC?,11,9,7,12,B
+Q2937,Discrete Maths,S25,hard,What is 10^50 mod 43?,15,19,18,17,D
+Q0086,Programming,S21,easy,"In Python, what does print(5 * 18 + 30) output?",120,106,96,117,A
+Q2274,Software Engineering,S04,medium,A connected control flow graph has 49 edges and 38 nodes. What is its cyclomatic complexity?,13,11,15,12,A
+Q2489,Computer Architecture,S26,easy,What is the binary form of decimal 363?,101000010,101011101,101101011,110101110,C
+Q1327,Operating Systems,S16,medium,"Four processes arrive at time 0 with bursts [2, 14, 18, 19] ms. What is the average FCFS waiting time in ms?",14,12,13,11,C
+Q1037,DBMS,S12,medium,"Queries return 289 and 273 distinct rows, with 11 in common. How many rows does their UNION return?",560,606,649,551,D
+Q2980,Discrete Maths,S05,hard,What is 2^18 mod 35?,28,29,30,25,B
+Q1991,Cybersecurity,S07,medium,"Diffie-Hellman uses p=29, g=3, private keys 8 and 13. What is the shared secret?",20,27,22,25,D
+Q0496,Data Structures,S40,medium,"In a 0-indexed array heap, what is the index of the right child of node 350?",677,702,813,788,B
+Q2668,Computer Architecture,S38,hard,A 4-stage pipeline with 7 ns per stage runs 79 instructions with no stalls. What is the total time in ns?,574,661,467,601,A
+Q1649,Networks,S37,medium,What is the network address of host 192.168.216.198/27?,192.168.216.224,192.168.216.32,192.168.216.96,192.168.216.192,D
+Q2466,Computer Architecture,S15,easy,What is the binary form of decimal 174?,10110100,10101110,10101010,10111111,B
+Q0610,Algorithms,S19,easy,What is the worst-case number of elements probed by binary search on 95962 sorted items?,18,15,20,17,D
+Q1402,Operating Systems,S30,hard,"How many FIFO page faults occur for references [5, 6, 5, 4, 2, 6, 2, 1, 4, 3] with 3 initially empty frames?",9,6,4,8,B
+Q0013,Programming,S28,easy,"In Python, what does print(18 * 26 + 12) output?",562,399,480,460,C
+Q2297,Software Engineering,S29,medium,A connected control flow graph has 24 edges and 14 nodes. What is its cyclomatic complexity?,15,9,13,12,D
+Q1958,Cybersecurity,S28,medium,"Diffie-Hellman uses p=31, g=6, private keys 6 and 10. What is the shared secret?",3,2,4,1,D
+Q2387,Software Engineering,S24,hard,"Task A (9 days) precedes B (3 days) and C (25 days), which run in parallel; D (18 days) follows both. What is the project duration?",42,43,52,47,C
+Q1448,Operating Systems,S06,hard,"How many FIFO page faults occur for references [6, 6, 4, 2, 1, 6, 1, 5, 1, 3] with 4 initially empty frames?",5,8,6,4,C
+Q0469,Data Structures,S37,medium,"In a 0-indexed array heap, what is the index of the left child of node 141?",283,320,263,272,A
+Q1869,Cybersecurity,S39,easy,Encrypt CIPHER with a Caesar cipher using shift 1.,DJQIFS,PVCURE,EKRJGT,TZGYVI,A
+Q0731,Algorithms,S03,medium,"How many swaps does bubble sort make to sort [20, 53, 43, 55, 11, 2] in ascending order?",7,10,12,13,B
+Q0480,Data Structures,S03,medium,"In a 0-indexed array heap, what is the index of the right child of node 225?",373,469,452,377,C
+Q2237,Software Engineering,S22,medium,A connected control flow graph has 44 edges and 38 nodes. What is its cyclomatic complexity?,11,8,9,7,B
+Q0781,Algorithms,S17,medium,"How many swaps does bubble sort make to sort [25, 10, 23, 42, 19, 15] in ascending order?",12,7,9,8,C
+Q1743,Networks,S39,hard,"58 packets cross 3 store-and-forward links, each taking 2 ms per packet. Ignoring other delays, what is the total time in ms?",143,122,141,120,D
+Q1931,Cybersecurity,S09,medium,"Diffie-Hellman uses p=31, g=5, private keys 12 and 4. What is the shared secret?",0,1,2,4,B
+Q1160,DBMS,S16,hard,How many blocks store 48011 unspanned records of 120 bytes with block size 4096 bytes?,1391,1413,1238,1673,B
+Q2232,Software Engineering,S31,medium,A connected control flow graph has 54 edges and 31 nodes. What is its cyclomatic complexity?,25,20,24,30,A
+Q2398,Software Engineering,S12,hard,"Task A (17 days) precedes B (15 days) and C (11 days), which run in parallel; D (6 days) follows both. What is the project duration?",35,33,45,38,D
+Q1252,Operating Systems,S36,easy,How many 16 KB pages are needed for a 191 KB process?,13,12,15,11,B
+Q1124,DBMS,S02,hard,How many blocks store 3148 unspanned records of 120 bytes with block size 4096 bytes?,84,100,93,77,C
+Q2824,Discrete Maths,S26,medium,In how many ways can a committee of 4 be chosen from 9 people?,127,126,121,111,B
+Q1236,Operating Systems,S38,easy,How many 16 KB pages are needed for a 50 KB process?,4,2,5,3,A
+Q1953,Cybersecurity,S33,medium,"Diffie-Hellman uses p=47, g=4, private keys 14 and 12. What is the shared secret?",31,28,30,24,B
+Q0792,Algorithms,S27,medium,"How many swaps does bubble sort make to sort [46, 15, 28, 11, 18, 6] in ascending order?",10,11,12,13,C
+Q0194,Programming,S19,medium,"What is the value of sum(range(19, 61, 3)) in Python?",473,539,480,643,B
+Q0840,Algorithms,S04,hard,"0/1 knapsack: weights [9, 3, 2, 12], profits [47, 39, 77, 74], capacity 16. What is the maximum profit?",163,192,156,143,A
+Q0680,Algorithms,S20,easy,What is the worst-case number of elements probed by binary search on 16946 sorted items?,15,13,14,17,A
+Q0337,Data Structures,S18,easy,"Values [60, 37, 68, 34, 53, 23] are pushed onto a stack in order, then 4 are popped. What is on top?",30,37,31,41,B
+Q0007,Programming,S04,easy,"In Python, what does print(19 * 25 + 16) output?",403,431,491,526,C
+Q2376,Software Engineering,S13,hard,"Task A (15 days) precedes B (10 days) and C (2 days), which run in parallel; D (9 days) follows both. What is the project duration?",31,34,28,32,B
+Q0539,Data Structures,S27,hard,"Keys [197, 54, 111, 61, 33] are inserted into a table of size 13 using h(k)=k mod 13 and linear probing. Which slot holds 33?",11,8,9,10,B

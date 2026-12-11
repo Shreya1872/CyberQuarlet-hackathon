@@ -1,0 +1,91 @@
+id,topic,setter,difficulty,question,A,B,C,D,answer
+Q0869,Algorithms,S13,hard,"0/1 knapsack: weights [2, 7, 13, 11], profits [41, 47, 26, 60], capacity 21. What is the maximum profit?",148,166,126,145,A
+Q0738,Algorithms,S08,medium,"How many swaps does bubble sort make to sort [12, 56, 39, 45, 59, 1] in ascending order?",6,7,4,9,B
+Q0688,Algorithms,S15,easy,What is the worst-case number of elements probed by binary search on 97794 sorted items?,17,14,15,18,A
+Q0836,Algorithms,S11,hard,"0/1 knapsack: weights [13, 8, 5, 6], profits [34, 61, 32, 45], capacity 22. What is the maximum profit?",142,117,138,155,C
+Q0863,Algorithms,S37,hard,"0/1 knapsack: weights [2, 5, 6, 12], profits [59, 55, 18, 30], capacity 18. What is the maximum profit?",145,115,114,132,D
+Q0683,Algorithms,S20,easy,What is the worst-case number of elements probed by binary search on 75534 sorted items?,15,17,19,14,B
+Q0624,Algorithms,S26,easy,What is the worst-case number of elements probed by binary search on 2506 sorted items?,13,14,9,12,D
+Q0736,Algorithms,S19,medium,"How many swaps does bubble sort make to sort [8, 59, 6, 58, 32, 42] in ascending order?",7,4,6,9,A
+Q0751,Algorithms,S32,medium,"How many swaps does bubble sort make to sort [26, 1, 40, 13, 54, 48] in ascending order?",7,1,5,4,D
+Q2663,Computer Architecture,S05,hard,A 3-stage pipeline with 2 ns per stage runs 64 instructions with no stalls. What is the total time in ns?,147,157,136,132,D
+Q2541,Computer Architecture,S39,medium,"Cache time is 10 ns, memory time 210 ns, hit ratio 80%. A miss costs both. What is the average access time in ns?",52,55,46,47,A
+Q2539,Computer Architecture,S19,medium,"Cache time is 14 ns, memory time 190 ns, hit ratio 80%. A miss costs both. What is the average access time in ns?",54,51,56,52,D
+Q2493,Computer Architecture,S18,easy,What is the binary form of decimal 590?,1010010100,111011010,1010000100,1001001110,D
+Q2516,Computer Architecture,S04,medium,"Cache time is 3 ns, memory time 340 ns, hit ratio 85%. A miss costs both. What is the average access time in ns?",60,54,59,52,B
+Q2424,Computer Architecture,S01,easy,What is the binary form of decimal 172?,10101100,10011100,10011111,10111111,A
+Q2404,Computer Architecture,S24,easy,What is the binary form of decimal 246?,11100110,100011001,11011001,11110110,D
+Q2509,Computer Architecture,S16,medium,"Cache time is 15 ns, memory time 60 ns, hit ratio 95%. A miss costs both. What is the average access time in ns?",17,19,15,18,D
+Q2646,Computer Architecture,S01,hard,A 5-stage pipeline with 6 ns per stage runs 271 instructions with no stalls. What is the total time in ns?,1589,1542,1650,1564,C
+Q2009,Cybersecurity,S04,hard,"For RSA with p=19, q=31 and e=7, what is the private exponent d?",504,487,463,444,C
+Q2038,Cybersecurity,S34,hard,"For RSA with p=31, q=37 and e=11, what is the private exponent d?",413,559,491,529,C
+Q2026,Cybersecurity,S30,hard,"For RSA with p=11, q=37 and e=11, what is the private exponent d?",131,144,146,115,A
+Q2071,Cybersecurity,S16,hard,"For RSA with p=19, q=31 and e=11, what is the private exponent d?",516,398,491,476,C
+Q1973,Cybersecurity,S20,medium,"Diffie-Hellman uses p=47, g=4, private keys 7 and 3. What is the shared secret?",5,2,4,3,D
+Q1941,Cybersecurity,S33,medium,"Diffie-Hellman uses p=29, g=8, private keys 15 and 10. What is the shared secret?",5,2,4,7,C
+Q2084,Cybersecurity,S31,hard,"For RSA with p=19, q=37 and e=13, what is the private exponent d?",377,307,349,405,C
+Q1906,Cybersecurity,S03,medium,"Diffie-Hellman uses p=47, g=10, private keys 15 and 14. What is the shared secret?",35,34,32,37,B
+Q2070,Cybersecurity,S18,hard,"For RSA with p=13, q=17 and e=5, what is the private exponent d?",81,77,87,74,B
+Q1128,DBMS,S24,hard,How many blocks store 70420 unspanned records of 100 bytes with block size 2048 bytes?,3653,4100,3586,3521,D
+Q1108,DBMS,S30,hard,How many blocks store 68295 unspanned records of 100 bytes with block size 512 bytes?,13659,13445,12403,14964,A
+Q1094,DBMS,S23,medium,"Queries return 216 and 272 distinct rows, with 35 in common. How many rows does their UNION return?",453,394,482,416,A
+Q1053,DBMS,S03,medium,"Queries return 181 and 268 distinct rows, with 8 in common. How many rows does their UNION return?",441,369,462,500,A
+Q0984,DBMS,S12,easy,Table R has 12 rows and S has 42 rows. How many rows does R CROSS JOIN S return?,596,504,457,597,B
+Q1103,DBMS,S16,hard,How many blocks store 23966 unspanned records of 100 bytes with block size 2048 bytes?,993,968,1199,1157,C
+Q0917,DBMS,S28,easy,Table R has 44 rows and S has 29 rows. How many rows does R CROSS JOIN S return?,1098,1361,1138,1276,D
+Q0968,DBMS,S32,easy,Table R has 40 rows and S has 39 rows. How many rows does R CROSS JOIN S return?,1444,1610,1867,1560,D
+Q1083,DBMS,S29,medium,"Queries return 144 and 179 distinct rows, with 31 in common. How many rows does their UNION return?",292,346,317,265,A
+Q0461,Data Structures,S33,medium,"In a 0-indexed array heap, what is the index of the right child of node 239?",553,552,413,480,D
+Q0342,Data Structures,S30,easy,"Values [35, 44, 30, 46, 97, 42] are pushed onto a stack in order, then 2 are popped. What is on top?",40,41,46,37,C
+Q0561,Data Structures,S26,hard,"Keys [180, 152, 67, 167, 147] are inserted into a table of size 11 using h(k)=k mod 11 and linear probing. Which slot holds 147?",8,7,2,5,D
+Q0495,Data Structures,S01,medium,"In a 0-indexed array heap, what is the index of the right child of node 197?",396,430,328,398,A
+Q0480,Data Structures,S03,medium,"In a 0-indexed array heap, what is the index of the right child of node 225?",373,469,452,377,C
+Q0349,Data Structures,S13,easy,"Values [13, 76, 57, 75, 67, 72] are pushed onto a stack in order, then 1 are popped. What is on top?",78,67,61,65,B
+Q0322,Data Structures,S13,easy,"Values [76, 86, 77, 53, 65, 97] are pushed onto a stack in order, then 2 are popped. What is on top?",57,61,46,53,D
+Q0455,Data Structures,S34,medium,"In a 0-indexed array heap, what is the index of the right child of node 171?",344,317,330,282,A
+Q0421,Data Structures,S26,medium,"In a 0-indexed array heap, what is the index of the right child of node 373?",671,896,793,748,D
+Q2936,Discrete Maths,S39,hard,What is 15^44 mod 88?,22,25,21,27,B
+Q2713,Discrete Maths,S22,easy,What is the GCD of 70 and 95?,7,5,3,4,B
+Q2789,Discrete Maths,S39,easy,What is the GCD of 75 and 255?,18,16,15,14,C
+Q2976,Discrete Maths,S04,hard,What is 3^31 mod 70?,16,15,20,17,D
+Q2900,Discrete Maths,S05,medium,In how many ways can a committee of 4 be chosen from 50 people?,187690,230300,209500,200607,B
+Q2748,Discrete Maths,S32,easy,What is the GCD of 840 and 168?,198,168,156,144,B
+Q2861,Discrete Maths,S30,medium,In how many ways can a committee of 3 be chosen from 15 people?,377,501,461,455,D
+Q2935,Discrete Maths,S32,hard,What is 7^34 mod 59?,54,45,51,47,C
+Q2939,Discrete Maths,S37,hard,What is 10^13 mod 82?,16,13,15,19,A
+Q1736,Networks,S01,hard,"28 packets cross 6 store-and-forward links, each taking 9 ms per packet. Ignoring other delays, what is the total time in ms?",342,297,293,268,B
+Q1579,Networks,S07,easy,What is the transmission delay in ms of a 2850000-bit packet on a 50 Mbps link?,57,55,65,48,A
+Q1679,Networks,S18,medium,What is the network address of host 192.168.166.67/28?,192.168.166.0,192.168.166.96,192.168.166.64,192.168.166.32,C
+Q1644,Networks,S35,medium,What is the network address of host 192.168.126.142/28?,192.168.126.80,192.168.126.240,192.168.126.192,192.168.126.128,D
+Q1608,Networks,S04,medium,What is the network address of host 192.168.45.197/27?,192.168.45.0,192.168.45.224,192.168.45.192,192.168.45.128,C
+Q1669,Networks,S05,medium,What is the network address of host 192.168.61.248/28?,192.168.61.16,192.168.61.96,192.168.61.240,192.168.61.112,C
+Q1592,Networks,S40,easy,What is the transmission delay in ms of a 875000-bit packet on a 25 Mbps link?,41,31,35,37,C
+Q1545,Networks,S17,easy,What is the transmission delay in ms of a 1600000-bit packet on a 50 Mbps link?,32,36,28,30,A
+Q1799,Networks,S27,hard,"55 packets cross 5 store-and-forward links, each taking 8 ms per packet. Ignoring other delays, what is the total time in ms?",472,440,525,419,A
+Q1437,Operating Systems,S28,hard,"How many FIFO page faults occur for references [2, 6, 4, 2, 1, 6, 1, 1, 5, 6] with 3 initially empty frames?",7,5,9,6,D
+Q1493,Operating Systems,S14,hard,"How many FIFO page faults occur for references [6, 2, 2, 4, 4, 6, 1, 5, 3, 6] with 3 initially empty frames?",7,8,9,6,A
+Q1293,Operating Systems,S27,easy,How many 16 KB pages are needed for a 100 KB process?,7,4,8,10,A
+Q1498,Operating Systems,S25,hard,"How many FIFO page faults occur for references [2, 5, 3, 6, 4, 6, 6, 1, 4, 6] with 4 initially empty frames?",3,9,6,4,C
+Q1290,Operating Systems,S40,easy,How many 4 KB pages are needed for a 109 KB process?,29,30,33,28,D
+Q1421,Operating Systems,S26,hard,"How many FIFO page faults occur for references [2, 5, 3, 3, 3, 1, 6, 1, 5, 2] with 3 initially empty frames?",7,6,4,8,A
+Q1371,Operating Systems,S35,medium,"Four processes arrive at time 0 with bursts [19, 6, 7, 5] ms. What is the average FCFS waiting time in ms?",22,19,16,21,B
+Q1342,Operating Systems,S38,medium,"Four processes arrive at time 0 with bursts [12, 18, 12, 10] ms. What is the average FCFS waiting time in ms?",25,21,23,24,B
+Q1452,Operating Systems,S36,hard,"How many FIFO page faults occur for references [2, 4, 2, 6, 1, 1, 5, 6, 4, 1] with 3 initially empty frames?",6,7,5,3,A
+Q0242,Programming,S21,hard,"Given f(0)=17 and f(n)=f(n-1)+4*n, what is f(9)?",225,197,160,224,B
+Q0153,Programming,S30,medium,"What is the value of sum(range(3, 72, 8)) in Python?",305,348,315,254,C
+Q0194,Programming,S19,medium,"What is the value of sum(range(19, 61, 3)) in Python?",473,539,480,643,B
+Q0270,Programming,S07,hard,"Given f(0)=2 and f(n)=f(n-1)+4*n, what is f(6)?",89,94,86,97,C
+Q0015,Programming,S38,easy,"In Python, what does print(4 * 25 + 32) output?",132,150,127,107,A
+Q0032,Programming,S06,easy,"In Python, what does print(5 * 4 + 45) output?",58,59,65,56,C
+Q0159,Programming,S12,medium,"What is the value of sum(range(16, 31, 7)) in Python?",69,77,67,59,A
+Q0088,Programming,S20,easy,"In Python, what does print(9 * 22 + 44) output?",201,214,257,242,D
+Q0158,Programming,S10,medium,"What is the value of sum(range(3, 65, 6)) in Python?",316,347,363,384,C
+Q2382,Software Engineering,S11,hard,"Task A (15 days) precedes B (7 days) and C (25 days), which run in parallel; D (14 days) follows both. What is the project duration?",48,55,54,51,C
+Q2153,Software Engineering,S15,easy,A 24 KLOC module has 96 defects. What is the defect density per KLOC?,6,2,7,4,D
+Q2175,Software Engineering,S13,easy,A 17 KLOC module has 68 defects. What is the defect density per KLOC?,6,7,3,4,D
+Q2330,Software Engineering,S12,hard,"Task A (18 days) precedes B (13 days) and C (15 days), which run in parallel; D (12 days) follows both. What is the project duration?",41,49,53,45,D
+Q2116,Software Engineering,S18,easy,A 51 KLOC module has 1071 defects. What is the defect density per KLOC?,24,21,23,17,B
+Q2133,Software Engineering,S20,easy,A 12 KLOC module has 228 defects. What is the defect density per KLOC?,19,18,21,22,A
+Q2346,Software Engineering,S15,hard,"Task A (11 days) precedes B (4 days) and C (3 days), which run in parallel; D (9 days) follows both. What is the project duration?",21,23,25,24,D
+Q2318,Software Engineering,S02,hard,"Task A (25 days) precedes B (15 days) and C (6 days), which run in parallel; D (4 days) follows both. What is the project duration?",38,51,43,44,D
+Q2336,Software Engineering,S24,hard,"Task A (20 days) precedes B (20 days) and C (22 days), which run in parallel; D (15 days) follows both. What is the project duration?",64,57,48,62,B

@@ -1,0 +1,66 @@
+{"time": "2026-12-10T16:40:40.888792+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T16:41:00.247434+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T16:41:09.340728+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-02", "question_count": 90, "sha256": "02d58b3c952826b351222953caf3f6ae8bd6bacb5864fad9b6913b842b8f03d3"}}
+{"time": "2026-12-10T16:42:42.613920+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-05", "question_count": 90, "sha256": "f67cd0dc650c05d191563ea1d55745941d5df30e5bc0ea523830b26200aa9cf1"}}
+{"time": "2026-12-10T16:47:40.008011+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-03", "question_count": 90, "sha256": "0ae2f8110be27783eeda13c8a91cd43c39dc973a190a6304d3c2f85a60b887c7"}}
+{"time": "2026-12-10T16:53:43.370098+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T17:51:36.128724+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T17:58:14.964816+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T17:58:24.212213+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T18:32:45.797441+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-10", "question_count": 90, "sha256": "48b93713f258281fee3044cfe12f1319ed6ddd622bf295b9a4ac3942e251f7ba"}}
+{"time": "2026-12-10T18:33:11.101206+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:11.282428+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:13.670297+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:14.702828+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:15.287303+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:15.414240+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:15.531233+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:15.663865+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:33:15.863187+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:49:03.860436+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:49:13.142183+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:49:35.360430+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T18:51:17.428742+00:00", "event": "TRUSTEE_APPROVED", "details": {"trustee_id": "T1", "approval_count": 1}}
+{"time": "2026-12-10T18:51:49.601726+00:00", "event": "TRUSTEE_APPROVED", "details": {"trustee_id": "T4", "approval_count": 2}}
+{"time": "2026-12-10T18:52:13.564709+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T4"}}
+{"time": "2026-12-10T18:52:18.411144+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T5"}}
+{"time": "2026-12-10T18:52:42.893204+00:00", "event": "TRUSTEE_APPROVED", "details": {"trustee_id": "T5", "approval_count": 3}}
+{"time": "2026-12-10T19:09:00.333806+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T19:09:04.141802+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "C058"}}
+{"time": "2026-12-10T19:09:13.219654+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-58", "question_count": 90, "sha256": "8dbd48b667be40b0c913378449b8dcef645a1e7f632486f73923649687d16c5b"}}
+{"time": "2026-12-10T19:09:16.634707+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "C058"}}
+{"time": "2026-12-10T19:09:18.283083+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "C058"}}
+{"time": "2026-12-10T19:09:19.497350+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "C058"}}
+{"time": "2026-12-10T19:10:59.005777+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "C058"}}
+{"time": "2026-12-10T19:13:46.324239+00:00", "event": "TRUSTEE_APPROVED", "details": {"trustee_id": "T5", "approval_count": 1}}
+{"time": "2026-12-10T19:13:58.228276+00:00", "event": "TRUSTEE_APPROVED", "details": {"trustee_id": "T1", "approval_count": 2}}
+{"time": "2026-12-10T19:14:16.790038+00:00", "event": "TRUSTEE_APPROVED", "details": {"trustee_id": "T4", "approval_count": 3}}
+{"time": "2026-12-10T19:14:20.787320+00:00", "event": "PAPER_RELEASED", "details": {"paper_id": "PAPER-DEMO-01", "centre_id": "C001", "token_bytes": 62}}
+{"time": "2026-12-10T19:17:57.439997+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T19:40:52.039119+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "0f9e5494471a258f2f36040bebf5e27cb39119e71c268a5cc82db35233e77d1d"}}
+{"time": "2026-12-10T21:03:22.927170+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T21:03:41.323819+00:00", "event": "LEAK_ANALYZED", "details": {"input_lines": 1, "candidate_count": 1, "top_match_ratio": 1.0}}
+{"time": "2026-12-10T23:26:43.797575+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T23:26:50.246730+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T23:27:00.165902+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-02", "question_count": 90, "sha256": "1b9c83cb0aad640d3e5b03a55d32509a9fab940340d601d7f1acaed48a3a3e28"}}
+{"time": "2026-12-10T23:28:27.176860+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:28:39.025853+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:29:00.702663+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:37:24.721406+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T23:37:34.477060+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:44:21.845151+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T23:44:31.518986+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:44:43.572052+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:51:23.455327+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T23:52:17.341073+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:53:01.372077+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:53:04.527415+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T23:53:08.917346+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:54:44.349956+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-01", "question_count": 90, "sha256": "9aa8d4f688e9b1ed03f7ee406df649a2b4ad96a406a1295dd7d496e875c3991d"}}
+{"time": "2026-12-10T23:54:49.111962+00:00", "event": "PAPER_GENERATED", "details": {"paper_id": "PAPER-DEMO-02", "question_count": 90, "sha256": "1b9c83cb0aad640d3e5b03a55d32509a9fab940340d601d7f1acaed48a3a3e28"}}
+{"time": "2026-12-10T23:55:06.352437+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:55:10.900079+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-10T23:55:20.271048+00:00", "event": "TRUSTEE_AUTH_FAILED", "details": {"trustee_id": "T1"}}
+{"time": "2026-12-11T00:31:45.051420+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "101"}}
+{"time": "2026-12-11T00:31:45.662752+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "101"}}
+{"time": "2026-12-11T00:31:47.052123+00:00", "event": "CENTRE_AUTH_FAILED", "details": {"centre_id": "101"}}
